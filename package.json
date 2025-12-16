@@ -19,7 +19,7 @@
     "@chakra-ui/vue": "^0.13.1",
     "@emotion/css": "^11.11.2",
     "@trpc/client": "^10.37.1",
-    "@trpc/server": "^10.37.1",
+    "@trpc/server": "^10.45.3",
     "trpc-nuxt": "^0.10.6",
     "zod": "^3.21.4"
   }
