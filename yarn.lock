@@ -1569,10 +1569,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@trpc/server@npm:^10.37.1":
-  version: 10.37.1
-  resolution: "@trpc/server@npm:10.37.1"
-  checksum: 0945bc60e1966f57c5944451a9a24b9d565f50e125e71369882379e6580de4ed2e2575a78c474709876d5e2e849fe0e133658c045484a230158516f59f23d7d7
+"@trpc/server@npm:^10.45.3":
+  version: 10.45.3
+  resolution: "@trpc/server@npm:10.45.3"
+  checksum: 623dfd484821673bd47680f5553cea866326ae35aeb8320cde762b51cad21f9ef2dbec212d01006b5457277bbfe096bcc1232219e013a023ec8af7a73948f6b1
   languageName: node
   linkType: hard
 
@@ -6001,7 +6001,7 @@ __metadata:
     "@emotion/css": ^11.11.2
     "@nuxt/devtools": latest
     "@trpc/client": ^10.37.1
-    "@trpc/server": ^10.37.1
+    "@trpc/server": ^10.45.3
     "@types/node": ^18.17.1
     nuxt: ^3.6.5
     prisma: ^5.1.1
